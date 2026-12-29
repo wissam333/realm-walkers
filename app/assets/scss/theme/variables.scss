@@ -1,0 +1,55 @@
+:root,
+:root.dark {
+  --primary: #c9a227;
+  --primary-soft: rgba(201, 162, 39, 0.14);
+  --primary-mid: rgba(201, 162, 39, 0.28);
+  --secondary: #8b3a2f;
+  --secondary-soft: rgba(139, 58, 47, 0.14);
+  --secondary-mid: rgba(139, 58, 47, 0.28);
+  --bg-page: #12100e;
+  --bg-surface: #1c1815;
+  --bg-elevated: #262019;
+  --border-color: #3a3128;
+  --text-primary: #f2e9d8;
+  --text-muted: #8a7f6e;
+  --text-sub: #b8ab95;
+  --success: #5aa06e;
+  --success-soft: rgba(90, 160, 110, 0.14);
+  --warning: #d08a2a;
+  --warning-soft: rgba(208, 138, 42, 0.14);
+  --danger: #c0453a;
+  --danger-soft: rgba(192, 69, 58, 0.16);
+  --fog: rgba(10, 8, 6, 0.94);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 15px;
+  --text-lg: 18px;
+  --text-xl: 24px;
+  --text-2xl: 30px;
+}
+
+:root.light {
+  --primary: #8a6a12;
+  --primary-soft: rgba(138, 106, 18, 0.12);
+  --primary-mid: rgba(138, 106, 18, 0.22);
+  --secondary: #8b3a2f;
+  --secondary-soft: rgba(139, 58, 47, 0.12);
+  --secondary-mid: rgba(139, 58, 47, 0.22);
+  --bg-page: #efe3cc;
+  --bg-surface: #f7eedd;
+  --bg-elevated: #e9dcc4;
+  --border-color: #cbb995;
+  --text-primary: #2b2115;
+  --text-muted: #8a7a60;
+  --text-sub: #5c4d38;
+  --success: #3f7d55;
+  --success-soft: rgba(63, 125, 85, 0.12);
+  --warning: #a8661a;
+  --warning-soft: rgba(168, 102, 26, 0.12);
+  --danger: #a8322a;
+  --danger-soft: rgba(168, 50, 42, 0.12);
+  --fog: rgba(46, 36, 24, 0.86);
+}

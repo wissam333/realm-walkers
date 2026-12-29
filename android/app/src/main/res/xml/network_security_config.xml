@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Offline LAN host uses a self-signed certificate; trust only that cert
+         in addition to the system store, never "user" CAs or all certs.
+         Cleartext is needed only for the plain-HTTP discovery beacon; API
+         calls stay HTTPS and are fingerprint-checked in app code. -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="@raw/host_cert" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

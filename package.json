@@ -1,0 +1,48 @@
+{
+  "name": "realmwalkers",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/assemble-map-pack.mjs && nuxt dev",
+    "generate": "node scripts/assemble-map-pack.mjs && nuxt generate",
+    "build": "npm run generate",
+    "preview": "nuxt preview",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test": "vitest run",
+    "icons": "node scripts/make-icons.cjs",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@capacitor-community/sqlite": "^8.1.0",
+    "@capacitor/android": "^8.3.1",
+    "@capacitor/app": "^8.1.0",
+    "@capacitor/core": "^8.3.1",
+    "@capacitor/filesystem": "^8.1.6",
+    "@capacitor/preferences": "^7.0.4",
+    "@capacitor/share": "^8.0.3",
+    "@capacitor/splash-screen": "^8.0.2",
+    "@capacitor/status-bar": "^8.0.2",
+    "@fancyapps/ui": "^6.1.15",
+    "@iconify-json/mdi": "^1.2.3",
+    "@iconify-json/ph": "^1.2.2",
+    "@nuxt/fonts": "^0.12.1",
+    "@nuxt/icon": "^2.1.0",
+    "@nuxtjs/i18n": "^10.2.1",
+    "@vueuse/core": "^13.9.0",
+    "maplibre-gl": "^5.13.0",
+    "nuxt": "^4.2.1",
+    "pmtiles": "^4.3.0",
+    "vue": "^3.5.24",
+    "vue-router": "^4.6.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.3.1",
+    "@nuxt/eslint": "^1.17.0",
+    "eslint": "^10.15.0",
+    "png2icons": "^2.0.1",
+    "prettier": "^3.10.1",
+    "sass": "^1.86.3",
+    "vitest": "^5.1.1"
+  }
+}

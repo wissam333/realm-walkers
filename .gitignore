@@ -1,0 +1,28 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+.history
+dist
+public_nuxt
+# Node dependencies
+node_modules
+sync-backend
+# Assembled map pack (from assets/map-pack by scripts/assemble-map-pack.mjs)
+public/maps/world.pmtiles
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files
+.env
+.env.*
+!.env.example

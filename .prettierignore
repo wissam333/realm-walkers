@@ -1,0 +1,11 @@
+.history/
+.nuxt/
+.output/
+android/
+dist/
+docs/
+my-app/node_modules/
+my-app/public_nuxt/
+node_modules/
+package-lock.json
+my-app/package-lock.json
