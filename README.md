@@ -21,3 +21,5 @@ The debug APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`.
 ## GitHub Actions
 
 `.github/workflows/android.yml` builds the debug APK on pushes to `main`, pull requests, and manual runs. Each run uploads the APK as the `realmwalkers-debug-apk` artifact.
+
+`.github/workflows/release.yml` publishes the debug APK to GitHub Releases on `v*` tags or manual runs with a tag name (default `v1.0.0`).
